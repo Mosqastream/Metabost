@@ -1,0 +1,12 @@
+<svg width="256" height="256" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="metaboostIconGradient" x1="8" y1="6" x2="46" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" />
+      <stop offset="1" stop-color="#6D28D9" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M28 6c1.88 0 3.6.98 4.57 2.59l3.2 5.36a2.8 2.8 0 1 1-4.8 2.87L28 11.67l-2.97 5.15a2.8 2.8 0 1 1-4.8-2.87l3.2-5.36A5.32 5.32 0 0 1 28 6Zm-12.16 16.15a3.3 3.3 0 0 1 2.93 1.78L28 41.63l9.23-17.7a3.3 3.3 0 0 1 5.86 3.05l-11.61 22.3a3.9 3.9 0 0 1-6.96 0l-11.6-22.3a3.3 3.3 0 0 1 2.92-4.83Z"
+    fill="url(#metaboostIconGradient)"
+  />
+</svg>
